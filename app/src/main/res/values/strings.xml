@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Etit</string>
+    <string name="acc_desc">Permite que a Etit feche apps (Forçar parada) e use os botões globais Voltar, Início, Recentes e Bloquear.</string>
+</resources>

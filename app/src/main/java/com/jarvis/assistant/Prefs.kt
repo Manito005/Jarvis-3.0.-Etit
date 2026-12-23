@@ -125,13 +125,13 @@ class Prefs(c: Context) {
     private fun putMap(key: String, k: String, v: String) {
         val m = LinkedHashMap<String, String>(readMap(key))
         m[k] = v
-        putS(key, JSONObject(m).toString())
+        putS(key, JSONObject().apply { m.forEach { (name, value) -> put(name, value) } }.toString())
     }
 
     private fun delMap(key: String, k: String) {
         val m = LinkedHashMap<String, String>(readMap(key))
         m.remove(k)
-        putS(key, JSONObject(m).toString())
+        putS(key, JSONObject().apply { m.forEach { (name, value) -> put(name, value) } }.toString())
     }
 
     // apelidos: "zap" -> "WhatsApp"
